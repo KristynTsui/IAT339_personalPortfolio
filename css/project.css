@@ -1,0 +1,194 @@
+/*
+  PROJECT PAGE STYLING
+  Styling for the individual project pages in /projects.
+  Navigation, typography and tag styles come from home.css
+*/
+
+/* Project Header */
+
+#project-header {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.back-link {
+  display: inline-block;
+  padding: 0.25rem 1.25rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+
+  text-decoration: none;
+  color: var(--light-beige);
+}
+
+.back-link:hover, .back-link:focus {
+  background-color: var(--light-beige);
+  color: var(--base-blue);
+}
+
+.project-title {
+  margin: 0.5rem 0 1rem;
+
+  font-size: 8vh;
+  line-height: 0.95;
+  color: var(--light-cream);
+}
+
+.project-summary {
+  max-width: 100rem;
+  margin: 0;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 3rem;
+
+  margin: 2rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--light-blue);
+}
+
+.meta-item dt {
+  color: var(--light-beige);
+}
+
+.meta-item dd {
+  margin: 0;
+}
+
+/* Project Header */
+
+/* Project Cover */
+
+.cover-image {
+  aspect-ratio: 16 / 9;
+  border-radius: 60px;
+
+  overflow: hidden;
+  background-color: var(--light-beige);
+  color: var(--base-brown);
+}
+
+.cover-image .photo-label, .figure-image .photo-label {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.cover-image img, .figure-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Project Cover */
+
+/* Project Story */
+
+#project-story {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-brown);
+  color: var(--light-cream);
+}
+
+.story-section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+
+  padding: 2rem 0;
+  border-top: 1px solid var(--light-beige);
+}
+
+.story-section:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.story-section:last-child {
+  padding-bottom: 0;
+}
+
+.story-section h2 {
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: var(--light-beige);
+}
+
+.story-body p {
+  max-width: 40rem;
+  margin: 0 0 1rem;
+}
+
+.story-body p:last-child {
+  margin-bottom: 0;
+}
+
+.story-figure {
+  margin: 1.5rem 0 0;
+  padding: 1rem;
+  border-radius: 40px 40px 40px 8px;
+
+  background-color: var(--light-cream);
+  color: var(--base-brown);
+}
+
+.figure-image {
+  aspect-ratio: 16 / 9;
+  border-radius: 1.5rem;
+
+  overflow: hidden;
+  background-color: var(--light-beige);
+}
+
+.story-figure figcaption {
+  padding: 0.75rem 0.5rem 0;
+}
+
+/* Project Story */
+
+/* Next Project */
+
+#project-next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.next-text h2 {
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.next-text p {
+  margin: 0.5rem 0 0;
+}
+
+.next-button {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+
+  font-family: inherit;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+/* Next Project */

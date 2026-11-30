@@ -1,0 +1,135 @@
+/*
+  ABOUT PAGE STYLING
+  Styling for about.html.
+  Navigation, typography, tags and photo styles come from home.css
+*/
+
+#about-style h2, #about-skills h2, #about-contact h2 {
+  margin: 0 0 1.5rem;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+/* About Intro */
+
+#about-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+
+  padding: 4rem 3rem 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.about-photos {
+  position: relative;
+  margin: 0 1rem 2rem 1rem;
+}
+
+.about-photos .photo-main {
+  width: 100%;
+  margin-left: 0;
+}
+
+.about-photos .photo-label {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.about-photos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-title {
+  margin: 0.5rem 0 1rem;
+
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+}
+
+.about-text p {
+  max-width: 36rem;
+}
+
+/* About Intro */
+
+/* Design Style */
+
+#about-style {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-brown);
+  color: var(--light-cream);
+}
+
+.style-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.style-card {
+  padding: 1.5rem 2rem;
+  border-radius: 40px 40px 40px 8px;
+
+  background-color: var(--light-cream);
+  color: var(--base-brown);
+}
+
+/* ref: https://www.w3schools.com/cssref/css3_pr_border-radius.php */
+.style-card:nth-child(even) {
+  border-radius: 40px 40px 8px 40px;
+}
+
+.style-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.05;
+  color: var(--base-red);
+}
+
+.style-card p {
+  margin: 0;
+}
+
+/* Design Style */
+
+/* Skills */
+
+#about-skills {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 4rem;
+}
+
+.skills-item h3 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--light-beige);
+}
+
+.skills-text {
+  margin: 2rem 0 0;
+}
+
+/* Skills */

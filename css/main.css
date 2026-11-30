@@ -1,0 +1,341 @@
+/*
+  HOMEPAGE STYLING
+  Styling for index.html, built on the colour variables from main.css
+*/
+
+:root {
+  --base-red: #5A1F23;
+  --base-blue: #252F47;
+  --base-brown: #654534;
+
+  --light-blue: #586D85;
+  --light-beige: #D2AF8E;
+  --light-cream: #FBEFD2;
+}
+
+/* Navigation Bar */
+
+.nav-main {
+  padding: 1rem;
+  border-radius: 100px;
+
+  background-color: var(--light-blue);
+  justify-content: center;
+  gap: 3rem;
+}
+
+.nav-link {
+  font-size: 1.25rem;
+  color: var(--light-beige);
+
+  background-color: var(--base-red);
+  padding: 0.5em 2rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+}
+
+.nav-link:hover, .nav-link:focus{
+  color: var(--light-cream);
+  text-decoration: underline;
+}
+
+/* Navigation Bar */
+
+/* Intro Section */
+
+#intro {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+
+  padding: 4rem 3rem 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.name {
+  margin: 0.5rem 0 1rem;
+
+  font-size: 13vh;
+  line-height: 0.95;
+  color: var(--light-cream);
+}
+
+.intro-text {
+  max-width: 45rem;
+}
+
+/* Tags */
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.yellow-tag {
+  display: inline-block;
+  margin: 0;
+  padding: 0.25rem 1.25rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+
+  color: var(--light-beige);
+}
+
+.red-tag {
+  padding: 0.1rem 1rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+
+  background-color: var(--base-red);
+  color: var(--light-cream);
+}
+
+/* Tags */
+
+/* Photo ref:https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/rotate */
+
+.photos {
+  position: relative;
+  min-height: 34rem;
+  margin: 0 1rem 2rem 0;
+}
+
+.photo-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  width: 82%;
+  margin-left: auto;
+  aspect-ratio: 4 / 5;
+  border-radius: 1.5rem;
+
+  background-color: var(--light-beige);
+  color: var(--base-brown);
+}
+
+.polaroid {
+  position: absolute;
+  left: 0;
+  bottom: -1.5rem;
+  width: 52%;
+  transform: rotate(-6deg);
+
+  padding: 0.75rem 0.75rem 2.5rem;
+  border-radius: 0.5rem;
+
+  background-color: var(--light-cream);
+  box-shadow: 0 0.5rem 1rem var(--base-red);
+}
+
+.polaroid-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  aspect-ratio: 1 / 1;
+  background-color: var(--light-blue);
+  color: var(--light-cream);
+}
+
+.photo-caption {
+  position: absolute;
+  right: 0;
+  bottom: -1.5rem;
+  transform: rotate(-3deg);
+}
+
+/* Five-point stars Ref:https://css-shape.com/star/ */
+.star {
+  position: absolute;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.star-large {
+  top: 2rem;
+  left: 12%;
+  transform: rotate(-20deg);
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--light-cream);
+}
+
+.star-small {
+  top: 55%;
+  right: -2rem;
+  transform: rotate(20deg);
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--light-blue);
+}
+
+/* Intro Section */
+
+/* Featured Projects */
+
+#featured {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-brown);
+  color: var(--light-cream);
+}
+
+.project-link {
+  color: var(--base-red);
+}
+
+.project-link:hover, .project-link:focus {
+  color: var(--base-blue);
+  text-decoration: none;
+}
+
+#featured h2, #approach h2 {
+  margin: 0 0 1.5rem;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  align-items: center;
+
+  padding: 1.5rem;
+  border-radius: 40px 40px 40px 8px;
+
+  background-color: var(--light-cream);
+  color: var(--base-brown);
+}
+
+/* Mirrored Card */
+
+.mirror {
+  grid-template-columns: 1.2fr 1fr;
+  border-radius: 40px 40px 8px 40px;
+}
+
+.mirror .card-image {
+  order: 2;
+}
+
+.card-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  aspect-ratio: 4 / 3;
+  border-radius: 1.5rem;
+
+  background-color: var(--light-beige);
+  color: var(--base-brown);
+}
+
+.card-content h3 {
+  margin: 0 0 0.5rem;
+  font-size: 2.25rem;
+  line-height: 1.05;
+  color: var(--base-red);
+}
+
+.card-content p {
+  margin: 0;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 1rem;
+
+  font-weight: 700;
+  color: var(--base-red);
+}
+
+.card-link:hover, .card-link:focus {
+  color: var(--light-blue);
+}
+
+/* Featured Projects */
+
+/* Approach Section */
+
+#approach {
+  margin-top: 1.5rem;
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-blue);
+  color: var(--light-cream);
+}
+
+.approach-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 4rem;
+}
+
+.approach-item h3 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--light-beige);
+}
+
+.approach-text {
+  margin: 2rem 0 0;
+}
+
+/* Approach Section */
+
+/* Citations Section */
+
+#citations {
+  padding: 1rem;
+  border-radius: 60px;
+
+  background-color: var(--base-brown);
+  color: var(--light-cream);
+}
+
+.citation-link {
+  color: var(--light-beige);
+}
+
+.citation-link:hover, .citation-link:focus {
+  color: var(--light-blue);
+}
+
+/* Citations Section */
+
+.footer-link {
+  color: var(--light-beige);
+}
+
+.footer-link:hover, .footer-link:focus {
+  color: var(--light-blue);
+}
+
+footer {
+  padding: 1rem;
+  border-radius: 60px;
+  justify-content: center;
+  gap: 2rem;
+
+  background-color: var(--light-blue);
+  color: var(--light-cream);
+}

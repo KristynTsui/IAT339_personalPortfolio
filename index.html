@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Personal Portfolio</title>
+
+    <link href="css/main.css" rel="stylesheet"/>
+    <link href="css/flexbox.css" rel="stylesheet"/>
+    <link href="css/fonts.css" rel="stylesheet"/>
+    <link href="css/home.css" rel="stylesheet"/>
+
+  </head>
+
+  <body>
+
+    <!-- Navigation // -->
+
+    <nav class="nav-main flexbox">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="#featured">Projects</a>
+        <a class="nav-link" href="/about.html">About</a>
+    </nav>
+
+    <!-- // Navigation -->
+
+
+    <div id="main-content">
+
+      <!-- Intro Section // -->
+      <section id="intro">
+
+        <div class="intro-text">
+          <p class="yellow-tag">Welcome to my portfolio!</p>
+          <h1 class="name">Kristyn Tsui</h1>
+
+          <p>Hello! I am a designer that has a strong interest in storytelling and using colour themes 
+            with shapes to add more dimension. I love collaborative projects that allow me to join my 
+            skills with others and use up a lot of space when designing. I like my colours to be calm 
+            in saturation and to keep my shapes more round with text that includes mostly elegant serifs. 
+            I prefer bigger and bolder text for easy readability, and I enjoy experimenting with lots 
+            of images and different styles of speaking while making publications.</p>
+
+          <ul class="tag-list">
+            <li class="red-tag">designer</li>
+            <li class="red-tag">storyteller</li>
+            <li class="red-tag">teamwork</li>
+          </ul>
+        </div>
+
+        <div class="photos">
+          <div class="photo-main">
+            <!-- replace w/ img -->
+            <span class="photo-label"><img src="images/about-photo.jpg" alt="p1"></span>
+          </div>
+
+          <div class="polaroid">
+            <div class="polaroid-photo">
+                <!-- replace w/ img -->
+              <span class="photo-label"><img src="images/about-photo.jpg" alt="p2"></span>
+            </div>
+          </div>
+
+          <div class="star star-large"></div>
+          <div class="star star-small"></div>
+
+          <p class="red-tag photo-caption">designer &amp; project manager</p>
+        </div>
+
+      </section>
+      <!-- // Intro Section -->
+
+
+
+      <!-- Featured Projects // -->
+      <section id="featured">
+
+        <h2>Projects</h2>
+
+        <div class="card-list">
+
+          <article class="project-card">
+            <div class="card-image">
+            <!-- replace w/ img -->
+              <span class="photo-label"><img src="images/about-photo.jpg" alt="Turnish Render"></span>
+            </div>
+            <div class="card-content">
+              <h3><a class="project-link" href="./projects/turnish.html">Pot Bound: The Turnish Relay</a></h3>
+              <p>An animated short about two vegetables racing to a soup pot.</p>
+              <ul class="tag-list">
+                <li class="red-tag">Maya</li>
+                <li class="red-tag">V-Ray</li>
+                <li class="red-tag">Photoshop</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card mirror">
+            <div class="card-image">
+            <!-- replace w/ img -->
+              <span class="photo-label"><img src="images/about-photo.jpg" alt="Sonder Poster"></span>
+            </div>
+            <div class="card-content">
+              <h3><a class="project-link" href="./projects/sonderoveryonder.html">Sonder Over Yonder</a></h3>
+              <p>A board game about the stories everyone carries where players choose to wander alone or wonder together.</p>
+              <ul class="tag-list">
+                <li class="red-tag">Figma</li>
+                <li class="red-tag">laser cutting</li>
+                <li class="red-tag">playtesting</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+      </section>
+      <!-- // Featured Projects -->
+
+    </div>
+
+    <footer class="flexbox">
+      <p class="footer-text">© 2026 Kristyn Tsui. All Rights Reserved.</p>
+      <p class="footer-links-list">
+        <span
+          ><a class="footer-link" href="styleguide.html"
+            >Style Guide</a
+          ></span
+        >
+        |
+        <span
+          ><a class="footer-link" href="#footer"
+            >Citations</a
+          ></span
+        >
+        |
+        <span
+          ><a
+            class="footer-link"
+            target="_blank"
+            href="#footer"
+            >GitHub Repository</a
+          ></span
+        >
+      </p>
+    </footer>
+  </body>
+</html>
