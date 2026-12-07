@@ -1,6 +1,7 @@
 /*
   HOMEPAGE STYLING
-  Styling for index.html, built on the colour variables from main.css
+  Styling for homepage, navigation, footers, tags
+  ref: https://css-tricks.com/complete-guide-css-grid-layout/
 */
 
 :root {
@@ -99,6 +100,22 @@
   color: var(--light-cream);
 }
 
+.tag-link {
+  font-size: 1.25rem;
+  color: var(--light-beige);
+  background-color: var(--base-blue);
+
+  padding: 0.5em 1rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+  
+  text-decoration: none;
+}
+
+.tag-link:hover, .tag-link:focus{
+  color: var(--light-cream);
+  text-decoration: underline;
+}
 /* Tags */
 
 /* Photo ref:https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/rotate */
@@ -214,6 +231,7 @@
 
 .project-card {
   display: grid;
+  /* % of space taken up by element (more to text) */
   grid-template-columns: 1fr 1.2fr;
   gap: 2rem;
   align-items: center;

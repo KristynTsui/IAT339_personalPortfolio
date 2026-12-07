@@ -1,7 +1,6 @@
 /*
   ABOUT PAGE STYLING
-  Styling for about.html.
-  Navigation, typography, tags and photo styles come from home.css
+  Styling for about artist page
 */
 
 #about-style h2, #about-skills h2, #about-contact h2 {
@@ -40,7 +39,7 @@
   width: 100%;
   height: 100%;
   padding: 0;
-  border-radius: inherit;
+  border-radius: 60px;
   overflow: hidden;
 }
 
