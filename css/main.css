@@ -12,6 +12,9 @@
   --light-blue: #586D85;
   --light-beige: #D2AF8E;
   --light-cream: #FBEFD2;
+
+  /* thickness of the coloured frame visible around each image */
+  --frame: 0.4rem;
 }
 
 /* Navigation Bar */
@@ -248,10 +251,16 @@
 .mirror {
   grid-template-columns: 1.2fr 1fr;
   border-radius: 40px 40px 8px 40px;
+
+  text-align: right;
 }
 
 .mirror .card-image {
   order: 2;
+}
+
+.mirror .tag-list {
+  justify-content: flex-end;
 }
 
 .card-image {
@@ -265,6 +274,7 @@
   background-color: var(--light-beige);
   color: var(--base-brown);
 }
+
 
 .card-content h3 {
   margin: 0 0 0.5rem;
@@ -357,3 +367,150 @@ footer {
   background-color: var(--light-blue);
   color: var(--light-cream);
 }
+
+/* Image Frames
+   The coloured boxes act as thin frames; the images sit on top, inset by --frame.
+   Kept at the end of the file so it overrides earlier rules. */
+
+.photo-main,
+.polaroid-photo,
+.card-image {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.photo-main .photo-label,
+.polaroid-photo .photo-label,
+.card-image .photo-label {
+  position: absolute;
+  inset: var(--frame);
+  display: block;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Inner corners = outer corners minus the frame, so the curves stay concentric */
+.photo-main .photo-label,
+.card-image .photo-label {
+  border-radius: calc(1.5rem - var(--frame));
+}
+
+.photo-main img,
+.polaroid-photo img,
+.card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+  /* Navigation */
+  .nav-main {
+    gap: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 40px;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+    padding: 0.4em 1.25rem;
+  }
+
+  /* Intro: stack text above photos */
+  #intro {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem 1.5rem 2rem;
+    border-radius: 40px;
+  }
+
+  .name {
+    font-size: clamp(3rem, 16vw, 6rem);
+  }
+
+  .photos {
+    min-height: 0;
+    margin: 0 0.5rem 2.5rem 0.5rem;
+  }
+
+  .star-small {
+    right: -0.5rem;
+  }
+
+  #featured {
+    padding: 2rem 1.25rem;
+    border-radius: 40px;
+  }
+
+  #featured h2, #approach h2 {
+    font-size: 2.25rem;
+  }
+
+  .project-card,
+  .mirror {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1rem;
+  }
+
+  .mirror {
+    text-align: left;
+  }
+
+  .mirror .card-image {
+    order: 0;
+  }
+
+  .mirror .tag-list {
+    justify-content: flex-start;
+  }
+
+  .card-content h3 {
+    font-size: 1.75rem;
+  }
+
+  /* Approach */
+  #approach {
+    padding: 2rem 1.25rem;
+    border-radius: 40px;
+  }
+
+  .approach-list {
+    gap: 1.5rem;
+  }
+
+  /* Footer */
+  footer {
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
+    border-radius: 40px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-main {
+    gap: 0.5rem;
+  }
+
+  .nav-link {
+    padding: 0.4em 1rem;
+    font-size: 0.95rem;
+  }
+
+  #intro,
+  #featured,
+  #approach {
+    border-radius: 30px;
+  }
+
+  .polaroid {
+    width: 60%;
+  }
+}
+
+/* Responsive */

@@ -34,22 +34,6 @@
   margin-left: 0;
 }
 
-.about-photos .photo-label {
-  display: block;
-  width: 100%;
-  height: 100%;
-  padding: 0;
-  border-radius: 60px;
-  overflow: hidden;
-}
-
-.about-photos img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .about-title {
   margin: 0.5rem 0 1rem;
 
@@ -132,3 +116,66 @@
 }
 
 /* Skills */
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+  #about-intro {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem 1.5rem 2rem;
+    border-radius: 40px;
+  }
+
+  .about-photos {
+    margin: 0 0.5rem 2.5rem 0.5rem;
+  }
+
+  .about-title {
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+  }
+
+  .about-text p {
+    max-width: 100%;
+  }
+
+  #about-style,
+  #about-skills {
+    padding: 2rem 1.25rem;
+    border-radius: 40px;
+  }
+
+  #about-style h2,
+  #about-skills h2,
+  #about-contact h2 {
+    font-size: 2.25rem;
+  }
+
+  .style-list {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .style-card {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .style-card h3 {
+    font-size: 1.75rem;
+  }
+
+  .skills-list {
+    gap: 1.5rem 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  #about-intro,
+  #about-style,
+  #about-skills {
+    border-radius: 30px;
+  }
+}
+
+/* Responsive */
