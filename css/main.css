@@ -5,6 +5,7 @@
 */
 
 :root {
+    /* colour variable intializations */
   --base-red: #5A1F23;
   --base-blue: #252F47;
   --base-brown: #654534;
@@ -13,8 +14,12 @@
   --light-beige: #D2AF8E;
   --light-cream: #FBEFD2;
 
-  /* thickness of the coloured frame visible around each image */
+  /* image border variable intialization */
   --frame: 0.4rem;
+}
+
+html {
+  background-color: var(--base-red);
 }
 
 /* Navigation Bar */
@@ -350,6 +355,8 @@
 
 /* Citations Section */
 
+/* Footer Section */
+
 .footer-link {
   color: var(--light-beige);
 }
@@ -368,9 +375,9 @@ footer {
   color: var(--light-cream);
 }
 
-/* Image Frames
-   The coloured boxes act as thin frames; the images sit on top, inset by --frame.
-   Kept at the end of the file so it overrides earlier rules. */
+/* Footer Section */
+
+/* Image Settings */
 
 .photo-main,
 .polaroid-photo,
@@ -389,7 +396,6 @@ footer {
   overflow: hidden;
 }
 
-/* Inner corners = outer corners minus the frame, so the curves stay concentric */
 .photo-main .photo-label,
 .card-image .photo-label {
   border-radius: calc(1.5rem - var(--frame));
@@ -404,11 +410,13 @@ footer {
   object-fit: cover;
 }
 
+/* Image Settings */
+
 /* Responsive */
 
+/* Mobile */
 @media (max-width: 800px) {
 
-  /* Navigation */
   .nav-main {
     gap: 0.75rem;
     padding: 0.75rem;
@@ -420,7 +428,6 @@ footer {
     padding: 0.4em 1.25rem;
   }
 
-  /* Intro: stack text above photos */
   #intro {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -473,7 +480,6 @@ footer {
     font-size: 1.75rem;
   }
 
-  /* Approach */
   #approach {
     padding: 2rem 1.25rem;
     border-radius: 40px;
@@ -483,33 +489,11 @@ footer {
     gap: 1.5rem;
   }
 
-  /* Footer */
   footer {
     gap: 0.5rem;
     padding: 1rem 1.25rem;
     border-radius: 40px;
     text-align: center;
-  }
-}
-
-@media (max-width: 500px) {
-  .nav-main {
-    gap: 0.5rem;
-  }
-
-  .nav-link {
-    padding: 0.4em 1rem;
-    font-size: 0.95rem;
-  }
-
-  #intro,
-  #featured,
-  #approach {
-    border-radius: 30px;
-  }
-
-  .polaroid {
-    width: 60%;
   }
 }
 

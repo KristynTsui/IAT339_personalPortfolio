@@ -3,6 +3,10 @@
   Styling for the individual project pages 
 */
 
+html {
+  background-color: var(--base-red);
+}
+
 /* Project Header */
 
 #project-header {
@@ -194,9 +198,9 @@
 
 /* Responsive */
 
+/* Mobile */
 @media (max-width: 800px) {
 
-  /* Header */
   #project-header {
     padding: 2rem 1.25rem;
     border-radius: 40px;
@@ -212,13 +216,11 @@
     margin-top: 1.5rem;
   }
 
-  /* Cover */
   .cover-image {
     aspect-ratio: 4 / 3;
     border-radius: 30px;
   }
 
-  /* Story: heading above body instead of side by side */
   #project-story {
     padding: 2rem 1.25rem;
     border-radius: 40px;
@@ -247,7 +249,6 @@
     border-radius: 1rem;
   }
 
-  /* Next project: stack text and button */
   #project-next {
     flex-direction: column;
     align-items: flex-start;
@@ -257,14 +258,6 @@
 
   .next-text h2 {
     font-size: 2.25rem;
-  }
-}
-
-@media (max-width: 500px) {
-  #project-header,
-  #project-story,
-  #project-next {
-    border-radius: 30px;
   }
 }
 

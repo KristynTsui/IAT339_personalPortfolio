@@ -3,6 +3,10 @@
   Styling for about artist page
 */
 
+html {
+  background-color: var(--base-red);
+}
+
 #about-style h2, #about-skills h2, #about-contact h2 {
   margin: 0 0 1.5rem;
   font-size: 3rem;
@@ -119,6 +123,7 @@
 
 /* Responsive */
 
+/* Mobile */
 @media (max-width: 800px) {
 
   #about-intro {
@@ -167,14 +172,6 @@
 
   .skills-list {
     gap: 1.5rem 2rem;
-  }
-}
-
-@media (max-width: 500px) {
-  #about-intro,
-  #about-style,
-  #about-skills {
-    border-radius: 30px;
   }
 }
 
