@@ -121,6 +121,60 @@ html {
 
 /* Skills */
 
+/* Contact */
+
+#about-contact {
+  padding: 3rem;
+  border-radius: 60px;
+
+  background-color: var(--base-brown);
+  color: var(--light-cream);
+}
+
+.contact-text {
+  margin: 0;
+}
+
+.social-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0.85rem;
+  border-radius: 100px;
+  border: 1px solid var(--light-beige);
+  box-sizing: border-box;
+
+  background-color: var(--base-red);
+  color: var(--light-beige);
+  text-decoration: none;
+}
+
+.social-link i {
+  font-size: 1.6rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.social-link:hover, .social-link:focus {
+  background-color: var(--light-beige);
+  color: var(--base-red);
+}
+
+/* Contact */
+
 /* Responsive */
 
 /* Mobile */
